@@ -21,9 +21,3 @@ Proba bez igre: `python analiza.py --test`
 ## Telemetrija uzivo
 U RoR.cfg: `OutGauge Mode=1`, `OutGauge IP=127.0.0.1`, `OutGauge Port=1355`,
 `OutGauge Delay=1.000000`. Zatim `python telemetrija.py`, vozi, Ctrl+C, pa `python grafici.py`.
-
-## Ogranicenja
-- Skripte za analizu jos nisu testirane sa igrom.
-- Ubrzanja i zone su procena iz polozaja i brzine.
-- Sektori su trecine duzine kruga.
-- Nema analize traction control-a.
